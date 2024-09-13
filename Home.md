@@ -8,7 +8,7 @@ Los colaboradores pueden listar todas las ramas disponibles en el repositorio re
 **git branch -r**
 Esto actualizará el listado de ramas remotas y permitirá ver todas las ramas existentes en el repositorio remoto.
 
-##2. Cambiar a la rama remota:
+## 2. Cambiar a la rama remota:
 Si los colaboradores quieren trabajar directamente en una rama que existe en GitHub, pueden cambiar a esa rama usando el comando:
 
 
@@ -16,7 +16,7 @@ Si los colaboradores quieren trabajar directamente en una rama que existe en Git
 Si la rama no está disponible localmente, deben usar:
 
 
-git checkout -b nombre-de-la-rama origin/nombre-de-la-rama
+**git checkout -b nombre-de-la-rama origin/nombre-de-la-rama**
 Este comando hace dos cosas:
 
 Crea una copia local de la rama remota llamada nombre-de-la-rama.
